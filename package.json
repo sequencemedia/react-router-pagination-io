@@ -1,6 +1,6 @@
 {
   "name": "react-router-pagination-io",
-  "version": "2.4.289",
+  "version": "2.4.290",
   "description": "React Router Pagination",
   "private": true,
   "main": "./app.mjs",
